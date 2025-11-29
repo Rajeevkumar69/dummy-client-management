@@ -1,0 +1,78 @@
+<div class="container-fluid py-3 px-3 bg-white">
+     <div class="row border-bottom mb-3">
+          <div class="col-12">
+               <h3 class="fw-semibold mb-2">Dashboard</h3>
+          </div>
+     </div>
+     <ng-container *ngIf="loading">
+          <div class="row g-3 mb-3">
+               <div class="col-12 col-lg-8 p-1">
+                    <div class="card border-round border-1 surface-border surface-card p-4 h-100">
+                         <p-skeleton width="35%" styleClass="mb-3" />
+                         <p-skeleton height="14rem" styleClass="mb-3" />
+                         <div class="flex justify-content-between">
+                              <p-skeleton width="5rem" height="1.5rem" />
+                              <p-skeleton width="5rem" height="1.5rem" />
+                         </div>
+                    </div>
+               </div>
+
+               <div class="col-12 col-lg-4 p-1">
+                    <div class="card border-round border-1 surface-border surface-card p-4 h-100">
+                         <p-skeleton width="50%" styleClass="mb-3" />
+                         <div class="flex flex-column gap-3">
+                              <p-skeleton height="2.5rem" />
+                              <p-skeleton height="2.5rem" />
+                              <p-skeleton height="2.5rem" />
+                              <p-skeleton height="2.5rem" />
+                         </div>
+                    </div>
+               </div>
+          </div>
+     </ng-container>
+     <ng-container *ngIf="loading">
+          <div class="row g-3 p-1">
+               <div class="col-12">
+                    <div class="card border-round border-1 surface-border surface-card p-4">
+                         <p-skeleton width="30%" styleClass="mb-3" />
+                         <p-skeleton width="100%" height="10rem" />
+                         <div class="flex justify-content-between align-items-center mt-3">
+                              <p-skeleton width="6rem" height="1.5rem" />
+                              <p-skeleton width="8rem" height="1.5rem" />
+                         </div>
+                    </div>
+               </div>
+          </div>
+
+     </ng-container>
+
+     <ng-container *ngIf="!loading">
+          <div class="row">
+               <div class="col-12">
+                    <small class="text-secondary lh-base">
+                         Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum, deleniti nihil. Nemo
+                         illum iusto nobis
+                         voluptate quod sequi aspernatur quasi quas labore ex, beatae, eveniet doloremque fugit animi
+                         minima nostrum,
+                         quia iste officia optio? Reprehenderit, modi officia corporis quibusdam ipsum consectetur! Unde
+                         impedit rem
+                         eos necessitatibus asperiores distinctio, vero sed, odit omnis minima porro ducimus
+                         reprehenderit. Numquam
+                         eligendi consequuntur iure, illo aut alias voluptatem deleniti atque ullam non nostrum tempora.
+                         Deserunt rerum
+                         similique culpa minima eos vel voluptatum possimus ullam cupiditate totam earum animi ea
+                         distinctio temporibus
+                         inventore, quis dolorum, suscipit atque quod. Sit ipsa beatae tempore labore enim
+                         exercitationem amet facere
+                         cum, aut optio molestias deserunt ipsum, obcaecati maxime suscipit esse dicta harum et
+                         similique numquam odio
+                         quod. Quibusdam saepe vitae velit. Laudantium nobis quo obcaecati pariatur odit eaque rerum
+                         explicabo saepe
+                         expedita consectetur sed atque veniam et ex reprehenderit, facere alias fugiat natus et veniam
+                         possimus,
+                         harum voluptate.
+                    </small>
+               </div>
+          </div>
+     </ng-container>
+</div>

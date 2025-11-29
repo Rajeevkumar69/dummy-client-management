@@ -1,0 +1,47 @@
+<p-sidebar [(visible)]="visible" [modal]="false" [baseZIndex]="1000" [showCloseIcon]="false" position="left"
+     styleClass="custom-sidebar">
+     <div class="flex flex-column h-full">
+          <div class="flex align-items-center justify-content-between px-4 py-3 border-bottom-1 surface-border">
+               <div class="d-flex align-items-center gap-2">
+                    <i class="pi pi-shield text-primary" style="font-size: 21px;"></i>
+                    <span class="fw-semibold ps-2 text-primary">Client Management</span>
+               </div>
+          </div>
+
+          <div class="overflow-y-auto d-flex-1">
+               <div class="px-4 py-3">
+                    <ul class="p-0 m-0">
+                         <li *ngFor="let item of sidebarItems" class="mb-1">
+                              <div class="d-flex align-items-center justify-content-between p-2 fs-17 menu-button cursor-pointer text-dark-emphasis"
+                                   [ngClass]="{ active: isActive(item.route) }" (click)="navigate(item)">
+                                   <div class="flex align-items-center">
+                                        <i [class]="item.icon + ' mr-3'"></i>
+                                        <span class="font-medium ps-2">{{ item.label }}</span>
+                                   </div>
+                                   <i *ngIf="item.subItems" class="pi"
+                                        [ngClass]="item.expanded ? 'pi-chevron-up' : 'pi-chevron-down'"></i>
+                              </div>
+
+                              <ul *ngIf="item.subItems && item.expanded" class="list-none p-0 m-0 overflow-hidden ps-5">
+                                   <li *ngFor="let sub of item.subItems" class="cursor-pointer">
+                                        <div class="d-flex align-items-center p-2 fs-17 menu-button text-dark-emphasis"
+                                             [ngClass]="{ active: isActive(sub.route) }" (click)="navigate(sub)">
+                                             <i [class]="sub.icon + ' mr-3 text-600'"></i>
+                                             <span class="font-medium ps-2 text-sm">{{ sub.label }}</span>
+                                        </div>
+                                   </li>
+                              </ul>
+                         </li>
+                    </ul>
+               </div>
+          </div>
+
+          <div class="p-4 border-top-1 surface-border cursor-pointer">
+               <div class="d-flex align-items-center gap-3 p-2">
+                    <p-avatar image="https://primefaces.org/cdn/primeng/images/demo/avatar/amyelsner.png" size="large"
+                         shape="circle"></p-avatar>
+                    <span class="font-medium text-900">Amy Elsner</span>
+               </div>
+          </div>
+     </div>
+</p-sidebar>

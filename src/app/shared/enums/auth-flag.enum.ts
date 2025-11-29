@@ -1,0 +1,4 @@
+export enum AUTH_FLAGS {
+     LOGGED_IN = 'USER_LOGGEDIN',
+     LOGGED_OUT = 'USER_LOGGEDOUT'
+}

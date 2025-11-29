@@ -1,0 +1,86 @@
+.app-header {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     height: 60px;
+     padding: 0 1.5rem;
+     background: #ffffff;
+     border-bottom: 1px solid #e6e9ee;
+     position: sticky;
+     top: 0;
+     z-index: 1002;
+
+     .center {
+          flex: 1;
+          display: flex;
+          justify-content: center;
+
+          .search-wrapper {
+               position: relative;
+               width: 40%;
+
+               .search-icon {
+                    position: absolute;
+                    left: 12px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    font-size: 1rem;
+                    color: #7a8594;
+               }
+
+               .search-input {
+                    padding: 8px 12px 8px 36px !important;
+                    border-radius: 6px;
+                    border: 1px solid transparent;
+                    background: #f9fafb;
+                    height: 36px;
+                    font-size: 0.95rem;
+                    box-sizing: border-box;
+                    outline: none;
+                    cursor: text;
+                    transition: none;
+
+                    &:focus {
+                         outline: none;
+                         border: 1px solid transparent;
+                         box-shadow: none;
+                    }
+               }
+          }
+     }
+
+     .right {
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+          margin-right: 200px !important;
+
+          .icon-btn {
+               width: 28px;
+               height: 28px;
+               font-size: 1rem;
+               padding: 0;
+               cursor: pointer;
+
+               .pi {
+                    font-size: 1.1rem;
+               }
+          }
+     }
+}
+
+.dark-theme {
+     .app-header {
+          background: #0b1220;
+          border-color: #16202a;
+
+          .search-input {
+               background: #0b1420;
+               color: #dbeafe;
+          }
+
+          .icon-btn {
+               color: #dbeafe;
+          }
+     }
+}

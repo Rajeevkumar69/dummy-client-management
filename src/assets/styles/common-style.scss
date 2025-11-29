@@ -1,0 +1,24 @@
+.fs-12 {
+     font-size: 12px;
+}
+
+.fs-17{
+     font-size: 17px;
+}
+
+label.form-label.required::after {
+     content: ' *';
+     color: #ff0000;
+}
+
+a {
+     cursor: pointer !important;
+}
+
+.p-left-30{
+     padding-left: 30px !important;
+}
+
+.cursor-pointer{
+     cursor: pointer !important;
+}

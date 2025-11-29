@@ -1,0 +1,14 @@
+<header class="app-header">
+     <div class="center">
+          <div class="search-wrapper">
+               <i class="pi pi-search search-icon"></i>
+               <input type="text" pInputText placeholder="Search..." class="search-input" />
+          </div>
+     </div>
+
+     <div class="right">
+          <button pButton icon="pi pi-moon" class="icon-btn" (click)="toggleTheme()"></button>
+          <button pButton icon="pi pi-bell" class="icon-btn"></button>
+          <button pButton icon="pi pi-sign-out" (click)="logout()" class="icon-btn"></button>
+     </div>
+</header>

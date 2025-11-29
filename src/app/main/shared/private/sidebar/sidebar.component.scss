@@ -1,0 +1,146 @@
+.custom-sidebar {
+     width: 16rem;
+     background: var(--surface-card);
+     box-shadow: var(--shadow-3);
+     border-right: 1px solid var(--surface-border);
+}
+
+
+ul>li {
+     list-style: none;
+}
+
+a {
+     text-decoration: none;
+}
+
+.menu-button {
+     cursor: pointer;
+     transition: all 0.15s ease-in-out !important;
+     border-radius: 6px !important;
+
+     &:hover {
+          background-color: #f0f8f8 !important;
+     }
+
+     &:active {
+          background-color: #0b7285 !important;
+          color: #fff !important;
+          transform: scale(0.97);
+     }
+
+     &:focus-visible {
+          outline: none !important;
+          box-shadow: none !important;
+     }
+}
+
+/* Active state when route is active */
+.menu-button.active {
+     background-color: #0b7285 !important;
+     color: #fff !important;
+}
+
+.menu-button.active i {
+     color: #fff !important;
+}
+
+
+
+
+/* Active menu item styles */
+// .active-menu {
+//      background: var(--primary-color) !important;
+//      color: white !important;
+// }
+
+// .active-menu i {
+//      color: white !important;
+// }
+
+// .active-submenu {
+//      background: var(--primary-100) !important;
+//      color: var(--primary-600) !important;
+// }
+
+// .active-submenu i {
+//      color: var(--primary-600) !important;
+// }
+
+/* Hover effects */
+.custom-sidebar a:hover,
+.custom-sidebar .p-ripple:hover {
+     background-color: var(--surface-100) !important;
+}
+
+/* Dropdown animations */
+.slidedown {
+     max-height: 0;
+     animation: slidedown 0.2s forwards;
+}
+
+.slideup {
+     animation: slideup 0.2s forwards;
+}
+
+@keyframes slidedown {
+     from {
+          max-height: 0;
+          opacity: 0;
+     }
+
+     to {
+          max-height: 200px;
+          opacity: 1;
+     }
+}
+
+@keyframes slideup {
+     from {
+          max-height: 200px;
+          opacity: 1;
+     }
+
+     to {
+          max-height: 0;
+          opacity: 0;
+     }
+}
+
+.hidden {
+     display: none;
+}
+
+/* Smooth transitions */
+.custom-sidebar a,
+.custom-sidebar .p-ripple {
+     transition: all 0.15s ease-in-out;
+     cursor: pointer;
+}
+
+/* Chevron rotation for dropdown */
+.pi-chevron-down {
+     transition: transform 0.15s ease-in-out;
+}
+
+.custom-sidebar .p-ripple:hover .pi-chevron-down {
+     transform: rotate(-180deg);
+}
+
+/* Scrollbar styling */
+.custom-sidebar ::-webkit-scrollbar {
+     width: 4px;
+}
+
+.custom-sidebar ::-webkit-scrollbar-track {
+     background: var(--surface-100);
+}
+
+.custom-sidebar ::-webkit-scrollbar-thumb {
+     background: var(--surface-300);
+     border-radius: 2px;
+}
+
+.custom-sidebar ::-webkit-scrollbar-thumb:hover {
+     background: var(--surface-400);
+}

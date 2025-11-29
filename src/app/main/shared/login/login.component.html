@@ -1,0 +1,57 @@
+<div class="login-container">
+     <div class="login-card">
+          <div class="login-left text-center">
+               <div class="login-logo pt-2  mb-4">
+                    <img src="../../../../assets/images/login/account.png" alt="logo" />
+               </div>
+               <h2 class="login-title mb-1">Welcome Back !</h2>
+               <p class="login-subtitle mb-4">Please enter your details</p>
+
+               <form [formGroup]="loginForm" (ngSubmit)="login()">
+                    <div class="login-form text-start">
+                         <div class="field mb-4">
+                              <label for="email" class="form-label required">Email Address</label>
+                              <input id="email" formControlName="email" (blur)="displaySingleFormError(loginForm)"
+                                   type="email" pInputText placeholder="Enter your email" class="w-100" />
+
+                              <span class="text-danger fw-semibold  fs-12" *ngIf="formErrors.email">{{ formErrors.email}}</span>
+                         </div>
+
+                         <div class="field mb-4">
+                              <label for="password" class="form-label required">Password</label>
+                              <input id="password" type="password" formControlName="password"
+                                   (blur)="displaySingleFormError(loginForm)" pInputText placeholder="Enter your password" class="w-100" />
+                              <span class="text-danger fw-semibold  fs-12" *ngIf="formErrors.password">{{formErrors.password }}</span>
+                         </div>
+
+                         <div class="d-flex justify-content-between align-items-center mb-4">
+                              <div class="d-flex align-items-center gap-2">
+                                   <p-checkbox inputId="remember" formControlName="remember" binary="true"></p-checkbox>
+                                   <label for="remember" class="remember-label mb-0">Remember me</label>
+                              </div>
+                              <a class="forgot-link">Forgot Password?</a>
+                         </div>
+
+                         <button pButton label="Login" class="login-btn" type="submit" [raised]="true"></button>
+
+                         <p class="terms-text mt-4">
+                              By creating an account, you agree to our
+                              <a>Terms of Service</a> and
+                              <a>Privacy Policy</a>
+                         </p>
+
+                         <p class="signup-text mt-3">
+                              Don’t have an account?
+                              <a>Sign Up</a>
+                         </p>
+                    </div>
+               </form>
+          </div>
+
+          <div class="login-right">
+               <div class="overlay-card">
+                    <img src="../../../../assets/images/login/login.png" alt="login-side" class="login-illustration" />
+               </div>
+          </div>
+     </div>
+</div>

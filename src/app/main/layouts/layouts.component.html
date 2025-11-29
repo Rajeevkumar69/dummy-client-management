@@ -1,0 +1,25 @@
+<div class="container-fluid">
+     <div class="row">
+          <div class="col-12">
+               <ng-container *ngIf="!isUserLoggedIn">
+                    <router-outlet></router-outlet>
+               </ng-container>
+
+               <ng-container *ngIf="isUserLoggedIn">
+                    <div class="main-widget">
+                         <div class="navbar-view">
+                              <app-header></app-header>
+                         </div>
+
+                         <div class="sidebar-view">
+                              <app-sidebar></app-sidebar>
+                         </div>
+
+                         <div class="router-outlet-view">
+                              <router-outlet></router-outlet>
+                         </div>
+                    </div>
+               </ng-container>
+          </div>
+     </div>
+</div>

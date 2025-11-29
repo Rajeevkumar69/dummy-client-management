@@ -1,0 +1,14 @@
+@import"./assets/styles/common-style.scss";
+
+* {
+     margin: 0 !important;
+     padding: 0 !important;
+}
+
+body {
+     font-family: Roboto, 'Helvetica Neue', sans-serif !important;
+}
+
+.p-button .p-button-label {
+     font-weight: 500 !important;
+}
